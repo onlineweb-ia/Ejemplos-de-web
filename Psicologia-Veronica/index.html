@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8f7f5">
+<title>Lic. Verónica Aliaga | Psicóloga Clínica</title>
+<style>
+:root{--ink:#171513;--muted:#5d5a57;--sand:#b39778;--sand-light:#e9ded1;--line:#e6e2de}
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;min-height:0;font-family:Inter,Arial,sans-serif;color:var(--ink)}
+body{background:linear-gradient(135deg,#fff 0%,#f8f7f5 54%,#efeeec 100%);overflow:hidden}
+.hero{width:100%;height:100vh;height:100dvh;min-height:0;display:flex;align-items:stretch;justify-content:center;padding:8px 12px;overflow:hidden}
+.profile{width:100%;max-width:540px;height:100%;min-height:0;margin:0 auto;display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:0}
+.intro{width:100%;min-width:0;padding:0;display:flex;flex-direction:column}
+h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(27px,7.4vw,34px);line-height:.99;letter-spacing:-1.15px;font-weight:500;margin:0 0 clamp(27px,4.4dvh,38px)}
+.intro-details{width:100%;padding:0;margin:0}
+.subtitle{font-size:clamp(11px,3.1vw,13px);line-height:1.35;color:var(--muted);margin:0 0 clamp(13px,2.5dvh,21px)}
+.profile-head{display:flex;gap:11px;align-items:center;margin:0}
+.portrait{width:clamp(68px,18.5vw,78px);height:clamp(68px,18.5vw,78px);flex:0 0 clamp(68px,18.5vw,78px);border-radius:12px;object-fit:cover;background:#e9e3dc}
+.name{font-size:clamp(16px,4.5vw,20px);line-height:1.15;margin:0 0 4px}
+.role{font-size:clamp(12px,3.3vw,14px);color:#3f3d3b;margin:0 0 4px}
+.specialty{font-size:clamp(10px,2.9vw,12px);line-height:1.35;color:var(--muted);margin:0}
+.rating{display:flex;align-items:center;gap:7px;margin:9px 0 0 calc(clamp(68px,18.5vw,78px) + 11px);flex-wrap:wrap;line-height:1}
+.score{font-size:19px}.stars{color:#b89b78;letter-spacing:1px;font-size:16px}.reviews{font-size:11px;color:#484542;text-decoration:underline;text-underline-offset:3px}
+.review-stage{width:100%;min-height:0;display:flex;flex-direction:column;justify-content:center;align-items:stretch;gap:9px;padding:10px 0}
+.review-heading{display:flex;align-items:center;justify-content:center;gap:9px;color:#817466;font-family:Georgia,'Times New Roman',serif;font-style:italic;font-size:clamp(12px,3.3vw,15px);text-align:center}
+.review-heading span{display:block;width:24px;height:1px;background:#c4aa8c;flex:0 0 24px}
+.review-card{position:relative;min-height:88px;display:flex;flex-direction:column;justify-content:center;background:rgba(255,255,255,.9);border:1px solid #eee9e3;border-radius:15px;padding:15px 16px 12px;box-shadow:0 3px 12px #34271808;opacity:1;transform:translateY(0);transition:opacity .55s ease,transform .55s ease}
+.review-card.is-fading{opacity:0;transform:translateY(5px)}
+.review-mark{position:absolute;left:11px;top:4px;color:#b39778;font-family:Georgia,serif;font-size:27px;line-height:1}
+.review-text{margin:0 0 9px 18px;font-size:clamp(11px,3vw,13px);line-height:1.4;font-style:italic;color:#292623}
+.review-meta{display:flex;justify-content:space-between;gap:10px;font-size:10px;color:#827b74}
+.review-meta strong{font-weight:500;color:#6c655e}
+.review-dots{display:flex;justify-content:center;gap:5px}
+.review-dots i{width:5px;height:5px;border-radius:50%;background:#d9d0c6;display:block}
+.review-dots i.active{width:16px;border-radius:5px;background:#b39778}
+.booking{width:100%;min-width:0;flex:0 0 auto;background:rgba(255,255,255,.9);border:1px solid #eeeae6;border-radius:17px;padding:10px;box-shadow:0 5px 16px #3427180b;margin:0}
+.booking h2{font-size:clamp(17px,4.9vw,21px);font-weight:500;line-height:1.05;letter-spacing:-.4px;margin:0 0 4px}
+.booking .hint{font-size:clamp(9px,2.6vw,11px);line-height:1.2;color:var(--muted);margin:0 0 7px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.field{width:100%;height:clamp(29px,4.1dvh,35px);border:1px solid var(--line);border-radius:8px;padding:0 9px;background:#fff;font:11px Arial;color:var(--ink);min-width:0}
+.full{grid-column:1/-1}
+.field:focus{outline:2px solid #c9b49b;outline-offset:1px}
+.field-label{display:block;font-size:10px;margin:6px 0 3px}
+.date-title{font-size:10px;margin:7px 0 4px}
+.days{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}
+.day{border:1px solid var(--line);background:#fff;border-radius:8px;padding:5px 1px;text-align:center;cursor:pointer;color:var(--ink);font:inherit}
+.day small{display:block;color:#777;font-size:9px;margin-bottom:2px}
+.day strong{display:block;font-size:14px;font-weight:500}
+.day em{display:block;font-size:8px;font-style:normal;color:#777;margin-top:1px}
+.day.active,.time.active{background:var(--sand-light);border-color:var(--sand-light)}
+.times{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin-top:6px}
+.time{height:clamp(29px,4.1dvh,34px);border:1px solid var(--line);background:#fff;border-radius:8px;font:11px Arial;cursor:pointer}
+.submit{width:100%;height:clamp(35px,4.8dvh,41px);border:0;border-radius:9px;background:#a88a6b;color:#fff;font-size:14px;margin-top:8px;cursor:pointer;transition:.2s}
+.submit:hover{background:#927555}
+.note{font-size:8px;color:#827b74;text-align:center;margin:4px 0 0}
+@media(min-width:701px){
+ .hero{padding:20px 24px}
+ .profile{max-width:620px}
+ h1{font-size:46px;margin-bottom:38px}
+ .subtitle{font-size:15px;margin-bottom:20px}
+ .portrait{width:100px;height:100px;flex-basis:100px}
+ .name{font-size:23px}.role{font-size:15px}.specialty{font-size:13px}
+ .rating{margin-left:112px}
+ .review-card{min-height:104px;padding:18px 20px 14px}
+ .review-text{font-size:14px}
+ .booking{padding:16px}
+ .booking h2{font-size:25px}.booking .hint{font-size:13px}
+ .field{height:42px;font-size:13px}
+ .field-label,.date-title{font-size:12px}
+ .day{padding:8px 2px}.day small,.day em{font-size:10px}.day strong{font-size:16px}
+ .time{height:40px;font-size:13px}.submit{height:48px;font-size:16px}
+}
+@media(max-width:380px){
+ .hero{padding-left:9px;padding-right:9px}
+ h1{font-size:25px;margin-bottom:clamp(24px,4dvh,31px)}
+ .subtitle{font-size:10px;margin-bottom:clamp(11px,2.1dvh,16px)}
+ .portrait{width:62px;height:62px;flex-basis:62px}
+ .profile-head{gap:9px}
+ .name{font-size:16px}.role{font-size:11px}.specialty{font-size:10px}
+ .rating{margin-left:71px;margin-top:6px;gap:5px}
+ .score{font-size:17px}.stars{font-size:14px}.reviews{font-size:10px}
+ .review-stage{gap:7px;padding:7px 0}
+ .review-heading{font-size:11px}
+ .review-card{min-height:80px;padding:12px 10px 9px}
+ .review-text{font-size:10px;line-height:1.3}
+ .booking{padding:8px}
+ .booking h2{font-size:16px}
+ .booking .hint{font-size:9px;margin-bottom:5px}
+ .field{height:27px;font-size:10px}
+ .field-label{margin:5px 0 3px}
+ .date-title{margin:5px 0 3px}
+ .day{padding:3px 0}.time{height:26px;font-size:10px}
+ .submit{height:31px;margin-top:6px;font-size:12px}
+ .note{margin-top:2px}
+}
+@media(max-height:760px) and (max-width:700px){
+ h1{margin-bottom:clamp(22px,3.8dvh,29px)}
+ .review-card{min-height:76px}
+ .booking{padding:8px}
+ .booking .hint{margin-bottom:5px}
+ .field{height:27px}
+ .field-label{margin-top:4px}
+ .date-title{margin-top:5px}
+ .day{padding:3px 0}
+ .time{height:26px}
+ .submit{height:31px;margin-top:6px}
+}
+@media(max-height:680px) and (max-width:700px){
+ .hero{padding-top:4px;padding-bottom:4px}
+ h1{font-size:23px;margin-bottom:18px}
+ .subtitle{font-size:9px;margin-bottom:9px}
+ .portrait{width:54px;height:54px;flex-basis:54px}
+ .name{font-size:15px}.role{font-size:10px}.specialty{font-size:9px}
+ .rating{margin-left:62px;margin-top:4px}
+ .review-stage{padding:3px 0;gap:4px}
+ .review-card{min-height:65px;padding:8px}
+ .review-text{font-size:9px;margin-bottom:5px}
+ .booking{padding:6px}
+ .booking h2{font-size:15px}
+ .booking .hint{font-size:8px;margin-bottom:3px}
+ .field{height:24px}
+ .field-label{font-size:9px;margin:3px 0 2px}
+ .date-title{font-size:9px;margin:3px 0 2px}
+ .day{padding:2px 0}
+ .day small,.day em{font-size:8px}.day strong{font-size:12px}
+ .times{margin-top:3px}.time{height:23px;font-size:9px}
+ .submit{height:27px;margin-top:4px;font-size:11px}
+ .note{font-size:7px;margin-top:1px}
+}
+@media(prefers-reduced-motion:reduce){.review-card{transition:none}}
+</style>
+</head>
+<body>
+<main class="hero">
+ <div class="profile">
+  <section class="intro" aria-label="Perfil profesional">
+   <h1>Un espacio para vos.<br>Tu bienestar importa.</h1>
+   <div class="intro-details">
+    <p class="subtitle">Atención psicológica profesional, cercana y confidencial. Conocé mi trabajo y reservá tu sesión online.</p>
+    <div class="profile-head">
+     <img class="portrait" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAoHCAkIBgoJCAkMCwoMDxoRDw4ODx8WGBMaJSEnJiQhJCMpLjsyKSw4LCMkM0Y0OD0/QkNCKDFITUhATTtBQj//2wBDAQsMDA8NDx4RER4/KiQqPz8/Pz8/Pz8/Pz8/Pz8/Pz8/Pz8/Pz8/Pz8/Pz8/Pz8/Pz8/Pz8/Pz8/Pz8/Pz8/Pz//wAARCAClANwDASIAAhEBAxEB/8QAHAAAAQUBAQEAAAAAAAAAAAAABgADBAUHAgEI/8QARhAAAgEDAgMDCAYHBwIHAAAAAQIDBAQRBSEGEjETQVEUIjJhcYGRoQdCUlOxwRUWIyQzctFEc3SSstLhYmMlJjVDZKLw/8QAGQEAAwEBAQAAAAAAAAAAAAAAAAIDAQQF/8QAIREAAgIDAQACAwEAAAAAAAAAAAECEQMhMRIyQRMiUWH/2gAMAwEAAhEDEQA/ANkYgAknAFRZLo5xGMDxNK6ky3IOg61GNYzRwzSfbNLtpPtmm69rAO+2k+2aXbSfbNN15QA520n2zS7aT7ZrilQB320n2zS7aT7Zrimp5UgiaSV1RFGWZjgCizR/t5B9c1528n2zQTrHH2n2hKWcT3RHVx5q+6qJ/pPBiZUsikp6FnytL6N8s1E3Euf4hroTS/eGsh/X/WI5A4MDp15WSijQvpB03UGW3vwLG4bYFjmNj7e730egcWGhuJe6Q155RN94aZVuauwK2zBzyib7w155RN941cVyaAHfKJvvGrk3M33jU331xIwVSTQA95VN961Mm+lD47Y1T3mpdkSBQrqOtzxTc4yADSudAaObyULkSmmVv5WfHbHNCFjxHHPZEs2GxVDHxHJFrBy/7LNY5mGqrdTfeNXJ1CZH9IMPAig654qhitQwYc2Ki2GvTXcmeUgHpW+0aaTZ30dx5o82QdVJqXQEbuWMLMjcrpuDRnp12l/YQ3MfSRc48D3j40QyJuhpwpWMy/xn9prg13L/ABX/AJjXAqggqVKlQAqVKlQAhXtKkd6wBq4uI7W3kuJ3CRxjmZjWR8X8Rz6lMVJKW6H9nCDsB4t4miTjfV2kuf0fA37OPeTHe3/FZ5erzthdyT1qTdstGNIqbieSUHfAqHawma5ZDnPKSPaKlxRTX975LZIWwcEgdaOdC4IEHLLd5L0rkojKDkCAQmzUkd1VU7kNjJFafrPCFubYtAzowGwB2rNNQs7iyuCsikrnvojJM2UHFB/9HvF8to8em6rIWtWOIpWOTEfAn7P4VrR2FfNtk2B5u471rXeAuIfLtP8AILiTmntx5hJ3ZP8AimUt0TlHVhka8zXnNmlVCZ6ajXGWBAqQabbAOSaAKk2[...snip...]";
+     <div>
+      <p class="name">Lic. Verónica Aliaga</p>
+      <p class="role">Psicóloga Clínica</p>
+      <p class="specialty">Especialista en Autoestima<br>y Gestión Emocional</p>
+     </div>
+    </div>
+    <div class="rating"><span class="score">5.0</span><span class="stars">★★★★★</span><a class="reviews" href="#reserva"> (551 evaluaciones)</a></div>
+   </div>
+  </section>
+  <section class="review-stage" aria-label="Testimonios de ejemplo">
+   <div class="review-heading"><span></span>Un espacio de escucha y acompañamiento<span></span></div>
+   <article class="review-card" id="rotatingReview" aria-live="polite">
+    <div class="review-mark">“</div>
+    <p class="review-text" id="reviewText">Me sentí escuchada desde el primer encuentro. Pude avanzar a mi ritmo y trabajar herramientas para mi día a día.</p>
+    <div class="review-meta"><strong id="reviewAuthor">Paciente · M.</strong><span id="reviewWhen">Testimonio ilustrativo</span></div>
+   </article>
+   <div class="review-dots" aria-hidden="true"><i class="active"></i><i></i><i></i></div>
+  </section>
+  <section class="booking" id="reserva" aria-label="Reservar sesión">
+   <h2>Reservá tu sesión online</h2>
+   <p class="hint">Completá tus datos, elegí el tema, el día y el horario.</p>
+   <form id="bookingForm">
+    <div class="fields">
+     <input class="field" name="nombre" placeholder="Nombre y apellido" autocomplete="name" required>
+     <input class="field" name="email" type="email" placeholder="Email" autocomplete="email" required>
+     <input class="field full" name="telefono" type="tel" placeholder="Teléfono (opcional)" autocomplete="tel">
+    </div>
+    <label class="field-label" for="tema">Tema de la sesión</label>
+    <select class="field" id="tema" name="tema">
+     <option>Autoestima</option><option>Gestión emocional</option><option>Ansiedad</option><option>Orientación psicológica</option>
+    </select>
+    <p class="date-title">Elegí día y horario</p>
+    <div class="days" role="group" aria-label="Elegir día">
+     <button class="day" type="button" data-day="Lun. 21 abr."><small>Lun.</small><strong>21</strong><em>ABR.</em></button>
+     <button class="day" type="button" data-day="Mar. 22 abr."><small>Mar.</small><strong>22</strong><em>ABR.</em></button>
+     <button class="day" type="button" data-day="Mié. 23 abr."><small>Mié.</small><strong>23</strong><em>ABR.</em></button>
+     <button class="day active" type="button" data-day="Jue. 24 abr."><small>Jue.</small><strong>24</strong><em>ABR.</em></button>
+     <button class="day" type="button" data-day="Vie. 25 abr."><small>Vie.</small><strong>25</strong><em>ABR.</em></button>
+    </div>
+    <div class="times" role="group" aria-label="Elegir horario">
+     <button class="time active" type="button" data-time="09:00 AM">09:00 AM</button>
+     <button class="time" type="button" data-time="11:00 AM">11:00 AM</button>
+     <button class="time" type="button" data-time="04:00 PM">04:00 PM</button>
+    </div>
+    <button class="submit" type="submit">♧ &nbsp; Pedir sesión</button>
+    <p class="note">La solicitud queda pendiente de confirmación.</p>
+   </form>
+  </section>
+ </div>
+</main>
+<script>
+let selectedDay='Jue. 24 abr.', selectedTime='09:00 AM';
+document.querySelectorAll('.day').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.day').forEach(x=>x.classList.remove('active'));b.classList.add('active');selectedDay=b.dataset.day}));
+document.querySelectorAll('.time').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.time').forEach(x=>x.classList.remove('active'));b.classList.add('active');selectedTime=b.dataset.time}));
+document.getElementById('bookingForm').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);alert('Solicitud preparada.\nNombre: '+f.get('nombre')+'\nFecha: '+selectedDay+'\nHorario: '+selectedTime+'\nTema: '+f.get('tema')+'\n\nEsta demostración no envía la reserva: falta conectar un sistema de agenda o WhatsApp.');});
+const rotatingReviews = [
+ {text:'Me sentí escuchada desde el primer encuentro. Pude avanzar a mi ritmo y trabajar herramientas para mi día a día.', author:'Paciente · M.', when:'Testimonio ilustrativo'},
+ {text:'Me sentí escuchada desde el primer encuentro. Pude avanzar a mi ritmo y trabajar herramientas para mi día a día.', author:'Paciente · L.', when:'Testimonio ilustrativo'},
+ {text:'La atención fue cálida y respetuosa. Tener un espacio para ordenar mis emociones hizo una diferencia para mí.', author:'Paciente · A.', when:'Testimonio ilustrativo'}
+];
+let reviewIndex = 0;
+const reviewCard = document.getElementById('rotatingReview');
+const reviewText = document.getElementById('reviewText');
+const reviewAuthor = document.getElementById('reviewAuthor');
+const reviewWhen = document.getElementById('reviewWhen');
+const reviewDots = document.querySelectorAll('.review-dots i');
+if (reviewCard && reviewText && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+ setInterval(() => {
+  reviewCard.classList.add('is-fading');
+  setTimeout(() => {
+   reviewIndex = (reviewIndex + 1) % rotatingReviews.length;
+   const item = rotatingReviews[reviewIndex];
+   reviewText.textContent = item.text;
+   reviewAuthor.textContent = item.author;
+   reviewWhen.textContent = item.when;
+   reviewDots.forEach((dot, index) => dot.classList.toggle('active', index === reviewIndex));
+   reviewCard.classList.remove('is-fading');
+  }, 560);
+ }, 4200);
+}
+</script>
+</body>
+</html>
