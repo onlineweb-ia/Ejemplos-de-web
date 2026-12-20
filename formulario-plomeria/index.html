@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#123b35">
+<title>Formulario para crear tu página web</title>
+<style>
+:root{--ink:#172b27;--muted:#63736e;--green:#176b57;--green2:#e8f3ef;--line:#dce6e1;--bg:#f4f7f5;--white:#fff;--warn:#fff6df}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{background:#123b35;color:white;padding:30px 18px 26px}
+.wrap{max-width:860px;margin:auto}
+header h1{font-size:clamp(25px,5vw,36px);line-height:1.15;margin:0 0 10px}
+header p{margin:0;color:#d6e8e1;max-width:680px}
+main{max-width:860px;margin:22px auto;padding:0 14px 40px}
+.notice{background:var(--warn);border:1px solid #f0dfa9;padding:13px 15px;border-radius:12px;margin-bottom:18px;color:#5e4a16}
+.card{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:20px;margin:0 0 16px;box-shadow:0 3px 12px #173d3010}
+h2{font-size:20px;margin:0 0 5px}
+.hint{color:var(--muted);font-size:14px;margin:0 0 16px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.field{min-width:0}.full{grid-column:1/-1}
+label,.label{display:block;font-weight:650;margin:0 0 6px}
+small{display:block;color:var(--muted);font-weight:400;font-size:13px;margin-top:4px}
+input[type=text],input[type=tel],input[type=email],input[type=url],input[type=number],select,textarea{width:100%;border:1px solid #cbd8d1;border-radius:10px;padding:12px;background:white;color:var(--ink);font:inherit;min-height:46px}
+textarea{min-height:92px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:3px solid #176b5722;border-color:var(--green)}
+.choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.choice{display:flex;align-items:flex-start;gap:9px;border:1px solid var(--line);border-radius:10px;padding:10px;font-weight:450}
+.choice input{margin-top:5px;accent-color:var(--green)}
+input[type=file]{width:100%;padding:12px;border:1px dashed #9bb4a8;border-radius:10px;background:#f8fbf9}
+.photo-list{font-size:13px;color:var(--muted);margin-top:8px;white-space:pre-wrap}
+.actions{position:sticky;bottom:0;background:#f4f7f5ee;backdrop-filter:blur(8px);padding:14px 0 calc(14px + env(safe-area-inset-bottom))}
+button{border:0;border-radius:12px;padding:15px 18px;background:var(--green);color:white;font:700 16px system-ui;cursor:pointer;width:100%}
+button:disabled{opacity:.6}.privacy{font-size:13px;color:var(--muted);margin:10px 2px 0}.required{color:#b3261e}
+@media(max-width:620px){.grid,.choices{grid-template-columns:1fr}.card{padding:16px}header{padding-top:25px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><h1>Preparemos tu página web</h1><p>Completá este formulario con la información de tus trabajos y servicios. Cuanto más detalle nos brindes, mejor podremos presentar tu negocio y facilitar que los clientes te contacten.</p></div></header>
+<main>
+<div class="notice"><strong>Importante:</strong> podés completar lo que ya sepas y dejar en blanco lo que todavía no tengas definido. Las fotos que adjuntes se compartirán desde tu teléfono si tu navegador lo permite; si no, WhatsApp se abrirá y tendrás que adjuntarlas manualmente.</div>
+<form id="brief">
+<section class="card"><h2>1. Datos del negocio</h2><p class="hint">Información principal que aparecerá en la página.</p><div class="grid">
+<div class="field"><label for="business">Nombre del negocio o nombre profesional <span class="required">*</span></label><input id="business" name="Nombre del negocio" required placeholder="Ej.: Servicios de Juan Pérez"></div>
+<div class="field"><label for="owner">Nombre y apellido del responsable <span class="required">*</span></label><input id="owner" name="Responsable" required></div>
+<div class="field"><label for="phone">Teléfono / WhatsApp de contacto <span class="required">*</span></label><input id="phone" name="Teléfono del negocio" type="tel" required placeholder="Con característica"></div>
+<div class="field"><label for="email">Correo electrónico</label><input id="email" name="Correo" type="email" placeholder="tunombre@correo.com"></div>
+<div class="field"><label for="location">Localidad y provincia donde vas a trabajar</label><input id="location" name="Localidad y provincia" placeholder="Ej.: localidad, La Pampa"></div>
+<div class="field"><label for="address">Dirección de referencia (no necesariamente pública)</label><input id="address" name="Dirección de referencia" placeholder="Completar cuando la tengas"><small>Se usará para organizar la información y, si corresponde, verificar el perfil de Google. No se mostrará en la web sin tu autorización.</small></div>
+<div class="field full"><label>¿Cómo trabajás?</label><div class="choices">
+<label class="choice"><input type="checkbox" name="Modalidad" value="Voy al domicilio del cliente"> Voy al domicilio del cliente</label>
+<label class="choice"><input type="checkbox" name="Modalidad" value="Atiendo en un local"> Atiendo en un local</label>
+<label class="choice"><input type="checkbox" name="Modalidad" value="Trabajo en obras/empresas"> Trabajo en obras o empresas</label>
+<label class="choice"><input type="checkbox" name="Modalidad" value="Trabajo con turnos"> Trabajo con turnos</label>
+</div></div>
+<div class="field full"><label for="zones">Localidades, barrios o zonas donde ofrecés servicios</label><textarea id="zones" name="Zonas de servicio" placeholder="Escribí las localidades donde realmente podés atender. Separalas con comas."></textarea></div>
+</div></section>
+<section class="card"><h2>2. Servicios que ofrecés</h2><p class="hint">Marcá todos los trabajos que realizás y agregá detalles.</p><div class="choices">
+<label class="choice"><input type="checkbox" name="Servicios" value="Plomería"> Plomería</label>
+<label class="choice"><input type="checkbox" name="Servicios" value="Pintura"> Pintura</label>
+<label class="choice"><input type="checkbox" name="Servicios" value="Gas"> Instalaciones / trabajos de gas</label>
+<label class="choice"><input type="checkbox" name="Servicios" value="Techos"> Techos</label>
+<label class="choice"><input type="checkbox" name="Servicios" value="Destapaciones"> Destapaciones</label>
+<label class="choice"><input type="checkbox" name="Servicios" value="Pérdidas de agua"> Reparación de pérdidas de agua</label>
+<label class="choice"><input type="checkbox" name="Servicios" value="Instalaciones sanitarias"> Instalaciones sanitarias</label>
+<label class="choice"><input type="checkbox" name="Servicios" value="Reparaciones generales"> Reparaciones generales</label>
+</div><div class="grid" style="margin-top:14px">
+<div class="field full"><label for="otherServices">Otros servicios o especialidades</label><textarea id="otherServices" name="Otros servicios" placeholder="Agregá cualquier otro trabajo que realices."></textarea></div>
+<div class="field full"><label for="serviceDetail">Explicá qué incluye cada servicio</label><textarea id="serviceDetail" name="Detalle de servicios" placeholder="Ej.: reparación de cañerías, colocación de griferías, impermeabilización, pintura interior/exterior..."></textarea></div>
+<div class="field"><label for="emergency">¿Atendés urgencias?</label><select id="emergency" name="Urgencias"><option value="">Seleccionar</option><option>Sí, todos los días</option><option>Sí, según disponibilidad</option><option>No</option></select></div>
+<div class="field"><label for="hours">Días y horarios de atención</label><input id="hours" name="Horarios" placeholder="Ej.: lunes a sábado, 8 a 18 h"></div>
+<div class="field"><label for="experience">Años de experiencia</label><input id="experience" name="Experiencia" placeholder="Ej.: 10 años"></div>
+<div class="field"><label for="warranty">¿Ofrecés garantía por los trabajos?</label><input id="warranty" name="Garantía" placeholder="Contá qué garantía ofrecés, si corresponde"></div>
+<div class="field full"><label for="gas">Si ofrecés trabajos de gas, ¿contás con matrícula habilitante vigente para las tareas que realizás?</label><select id="gas" name="Matrícula de gas"><option value="">No corresponde / Prefiero aclararlo después</option><option>Sí</option><option>No</option><option>No realizo instalaciones de gas; solo otros trabajos</option></select><small>La web describirá únicamente los trabajos y habilitaciones que correspondan.</small></div>
+</div></section>
+<section class="card"><h2>3. Información para presentar tu negocio</h2><p class="hint">Esto nos ayuda a escribir los textos de la página con información real.</p><div class="grid">
+<div class="field full"><label for="about">Contanos sobre vos y tu negocio</label><textarea id="about" name="Descripción del negocio" placeholder="¿Hace cuánto trabajás? ¿Cómo empezaste? ¿Trabajás solo o con un equipo?"></textarea></div>
+<div class="field full"><label for="difference">¿Qué te diferencia de otros profesionales?</label><textarea id="difference" name="Diferenciales" placeholder="Ej.: experiencia, prolijidad, puntualidad, atención personalizada..."></textarea></div>
+<div class="field full"><label for="process">¿Cómo es el proceso para contratarte?</label><textarea id="process" name="Proceso de contratación" placeholder="Ej.: el cliente envía fotos por WhatsApp, coordinan una visita y preparás un presupuesto."></textarea></div>
+<div class="field"><label for="quote">¿Cómo presupuestás?</label><select id="quote" name="Presupuestos"><option value="">Seleccionar</option><option>Presupuesto después de ver el trabajo</option><option>Presupuesto aproximado por fotos o WhatsApp</option><option>Visita de evaluación</option><option>Depende del trabajo</option></select></div>
+<div class="field"><label for="payment">Medios de pago que aceptás</label><input id="payment" name="Medios de pago" placeholder="Efectivo, transferencia, etc."></div>
+<div class="field full"><label for="faq">Preguntas frecuentes que suelen hacerte</label><textarea id="faq" name="Preguntas frecuentes" placeholder="Ej.: ¿trabajás los sábados?, ¿vas a domicilio?, ¿cobrás visita?"></textarea></div>
+</div></section>
+<section class="card"><h2>4. Fotos, trabajos y material visual</h2><p class="hint">Subí fotos propias y autorizadas. Elegí imágenes nítidas de trabajos terminados, herramientas, equipo o antes y después.</p><div class="grid">
+<div class="field full"><label for="logo">Logo del negocio (si tenés)</label><input id="logo" type="file" accept="image/*"></div>
+<div class="field full"><label for="photos">Fotos de tus trabajos <span class="required">*</span></label><input id="photos" type="file" accept="image/*" multiple><small>Podés seleccionar varias fotos a la vez. Recomendado: entre 5 y 15 imágenes.</small><div id="photoList" class="photo-list">Todavía no seleccionaste fotos.</div></div>
+<div class="field full"><label for="extraFiles">Otros archivos (opcional)</label><input id="extraFiles" type="file" accept="image/*,.pdf" multiple><small>Por ejemplo: folleto, lista de servicios o certificado que quieras mostrar.</small></div>
+<div class="field full"><label for="photoNotes">¿Qué muestran las fotos?</label><textarea id="photoNotes" name="Descripción de fotos" placeholder="Ej.: instalación de baño, reparación de techo, pintura de interiores."></textarea></div>
+</div></section>
+<section class="card"><h2>5. Opiniones y confianza</h2><p class="hint">Solo utilizaremos testimonios reales y con autorización.</p><div class="grid">
+<div class="field full"><label for="reviews">¿Tenés reseñas o comentarios de clientes que podamos publicar?</label><textarea id="reviews" name="Testimonios" placeholder="Podés escribirlos aquí o compartir capturas autorizadas por los clientes."></textarea></div>
+<div class="field full"><label for="proof">¿Tenés matrícula, certificaciones, cursos o seguros que quieras mencionar?</label><textarea id="proof" name="Credenciales" placeholder="Indicá cuáles y si tenés documentación o fotos para respaldarlo."></textarea></div>
+</div></section>
+<section class="card"><h2>6. Diseño y contenido de la página</h2><p class="hint">Elegí una orientación visual. Podemos ajustar el diseño después de ver tus respuestas.</p><div class="grid">
+<div class="field"><label for="style">Estilo que preferís</label><select id="style" name="Estilo"><option value="">Elegir o dejar a criterio del diseñador</option><option>Profesional y moderno</option><option>Simple y claro</option><option>Industrial / técnico</option><option>Elegante</option><option>Me da igual, elegí vos</option></select></div>
+<div class="field"><label for="colors">Colores preferidos</label><input id="colors" name="Colores" placeholder="Ej.: azul, gris y blanco"></div>
+<div class="field full"><label for="inspiration">¿Hay alguna página web que te guste?</label><input id="inspiration" name="Web de referencia" type="url" placeholder="Pegá el enlace si tenés uno"></div>
+<div class="field full"><label>¿Qué querés que haga principalmente el visitante?</label><div class="choices">
+<label class="choice"><input type="checkbox" name="Objetivo web" value="Contactarme por WhatsApp"> Contactarme por WhatsApp</label>
+<label class="choice"><input type="checkbox" name="Objetivo web" value="Llamarme"> Llamarme</label>
+<label class="choice"><input type="checkbox" name="Objetivo web" value="Pedir presupuesto"> Pedir presupuesto</label>
+<label class="choice"><input type="checkbox" name="Objetivo web" value="Ver mis trabajos"> Ver mis trabajos</label>
+</div></div>
+<div class="field full"><label for="extra">¿Hay algo más que quieras incluir o aclarar?</label><textarea id="extra" name="Otras indicaciones"></textarea></div>
+</div></section>
+<section class="card"><h2>7. Google y publicación</h2><p class="hint">Estos datos nos ayudan a preparar tu presencia digital correctamente.</p><div class="grid">
+<div class="field"><label for="google">¿Ya tenés un Perfil de Empresa en Google?</label><select id="google" name="Perfil de Google"><option value="">Seleccionar</option><option>Sí, ya está creado</option><option>No, todavía no</option><option>No estoy seguro</option></select></div>
+<div class="field"><label for="domain">¿Tenés un dominio propio?</label><select id="domain" name="Dominio"><option value="">Seleccionar</option><option>Sí</option><option>No</option><option>No sé qué es un dominio</option></select></div>
+<div class="field full"><label for="googleLink">Enlace de tu perfil de Google, si existe</label><input id="googleLink" name="Enlace Google" type="url" placeholder="Pegá el enlace"></div>
+<div class="field full"><label for="social">Redes sociales o perfiles actuales</label><textarea id="social" name="Redes sociales" placeholder="Instagram, Facebook, TikTok u otros enlaces."></textarea></div>
+<div class="field full"><label>Autorización para usar el material enviado</label><label class="choice"><input type="checkbox" id="permission" required> Confirmo que tengo autorización para compartir las fotos, logos y testimonios que adjunto, y autorizo su evaluación para preparar mi página web. <span class="required">*</span></label></div>
+</div></section>
+<div class="actions"><button type="submit" id="send">Enviar respuestas por WhatsApp</button><p class="privacy">Al tocar el botón se abrirá la opción para compartir la información y los archivos. Revisá el mensaje antes de enviarlo.</p></div>
+</form>
+</main>
+<script>
+const form=document.getElementById('brief'),photoInput=document.getElementById('photos'),logoInput=document.getElementById('logo'),extraInput=document.getElementById('extraFiles'),photoList=document.getElementById('photoList'),sendButton=document.getElementById('send'),target='5491168713479';
+function selectedFiles(){return [...(logoInput.files||[]),...(photoInput.files||[]),...(extraInput.files||[])];}
+function updatePhotos(){const files=selectedFiles();photoList.textContent=files.length?files.map(f=>'• '+f.name+' ('+(f.size/1024/1024).toFixed(1)+' MB)').join('\n'):'Todavía no seleccionaste fotos.';}
+[logoInput,photoInput,extraInput].forEach(el=>el.addEventListener('change',updatePhotos));
+function makeMessage(){const lines=['FORMULARIO PARA LA PÁGINA WEB',''],done=new Set();for(const el of form.querySelectorAll('input[name],select[name],textarea[name]')){const name=el.name;if(!name||el.type==='file')continue;if(el.type==='checkbox'){if(!done.has(name)){const vals=[...form.querySelectorAll('[name="'+CSS.escape(name)+'"]:checked')].map(x=>x.value);if(vals.length)lines.push(name+': '+vals.join(', '));done.add(name);}}else{const val=(el.value||'').trim();if(val)lines.push(name+': '+val);}}const files=selectedFiles();lines.push('', 'ARCHIVOS ADJUNTOS SELECCIONADOS: '+files.length);files.forEach(f=>lines.push('• '+f.name));lines.push('', 'Enviado desde el formulario web.');return lines.join('\n');}
+form.addEventListener('submit',async e=>{e.preventDefault();if(!form.reportValidity())return;sendButton.disabled=true;sendButton.textContent='Preparando WhatsApp…';const message=makeMessage(),files=selectedFiles();try{if(files.length&&navigator.share&&navigator.canShare&&navigator.canShare({files})){await navigator.share({title:'Datos para mi página web',text:message,files});}else{window.open('https://wa.me/'+target+'?text='+encodeURIComponent(message),'_blank');if(files.length)alert('WhatsApp se abrirá con tus respuestas. Adjuntá las fotos manualmente en el chat.');}}catch(err){if(err.name!=='AbortError'){window.open('https://wa.me/'+target+'?text='+encodeURIComponent(message),'_blank');alert('Si las fotos no se adjuntaron, adjuntalas manualmente en WhatsApp.');}}finally{sendButton.disabled=false;sendButton.textContent='Enviar respuestas por WhatsApp';}});
+</script>
+</body>
+</html>
