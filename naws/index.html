@@ -1,22 +1,168 @@
-<!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fff"><title>NAWS — Tecnología para negocios</title>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="NAWS desarrolla soluciones con inteligencia artificial y tecnología para simplificar el trabajo de los negocios.">
+<title>NAWS — Inteligencia y tecnología para negocios</title>
 <style>
-:root{--black:#111;--gray:#747474;--line:#eaeaea;--soft:#f5f5f3}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--black);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 44px));margin:auto}header{height:78px;border-bottom:1px solid #eee;display:flex;align-items:center}.nav{display:flex;align-items:center;justify-content:space-between}.logo{font-size:27px;letter-spacing:-1.8px;font-weight:650}.links{display:flex;align-items:center;gap:26px;font-size:13px;color:#555}.pill,.btn{border:1px solid #ddd;border-radius:999px;padding:13px 18px;font-size:13px;font-weight:650;display:inline-flex;align-items:center;gap:10px}.pill{border-color:#111}.hero{padding:105px 0 85px;display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}.eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#777;font-weight:700}h1{font-size:clamp(45px,6vw,74px);line-height:1;letter-spacing:-4.5px;font-weight:580;margin:22px 0}.gray{color:#888}.lead{font-size:17px;line-height:1.7;color:var(--gray);max-width:540px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.dark{background:#111;color:#fff;border-color:#111}.art{height:340px;border-radius:28px;background:linear-gradient(145deg,#f7f7f5,#ededeb);display:grid;place-items:center;position:relative;overflow:hidden}.nbox{width:132px;height:132px;border-radius:35px;background:linear-gradient(145deg,#242424,#050505);color:#fff;display:grid;place-items:center;font-size:54px;font-weight:600;letter-spacing:-5px;box-shadow:0 25px 60px #0003;animation:lift 2.8s ease-in-out infinite;z-index:2}.ring{position:absolute;width:250px;height:250px;border:1px solid #d5d5d1;border-radius:50%;animation:spin 5s linear infinite}.ring:before,.ring:after{content:"";position:absolute;border:1px solid #ddd;border-radius:50%;inset:28px}.ring:after{inset:57px}.orb{position:absolute;width:42px;height:42px;background:white;border:1px solid #e5e5e5;border-radius:14px;display:grid;place-items:center;box-shadow:0 8px 20px #0001;animation:float 2.4s ease-in-out infinite}.o1{top:55px;right:70px}.o2{bottom:48px;left:65px;animation-delay:-1s}.o3{bottom:58px;right:55px;animation-delay:-1.6s}@keyframes spin{to{transform:rotate(360deg)}}@keyframes lift{50%{transform:translateY(-7px) scale(1.035)}}@keyframes float{50%{transform:translateY(-9px)}}section{padding:75px 0}.head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:30px}h2{font-size:clamp(32px,4vw,46px);letter-spacing:-2px;line-height:1.05;font-weight:580;margin:12px 0}.head p,.card p,.step p{font-size:14px;line-height:1.7;color:var(--gray);max-width:420px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{border:1px solid var(--line);border-radius:22px;padding:25px;min-height:205px}.icon{width:40px;height:40px;border-radius:13px;background:#f2f2f0;display:grid;place-items:center;margin-bottom:28px}.card h3,.step h3{margin:0 0 8px;font-size:19px}.card p{margin:0}.feature{background:#111;color:#fff;border-radius:30px;padding:44px;display:grid;grid-template-columns:1fr .9fr;gap:38px;align-items:center}.feature .eyebrow{color:#aaa}.feature p{color:#bbb;line-height:1.7;font-size:14px;max-width:490px}.feature h2{font-size:clamp(34px,4vw,50px)}.feature .btn{background:#fff;color:#111;margin-top:12px}.credit{background:linear-gradient(145deg,#252525,#090909);border:1px solid #3c3c3c;border-radius:22px;aspect-ratio:1.586/1;padding:22px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 25px 55px #0004}.credit-top{display:flex;justify-content:space-between;color:#aaa;font-size:10px;letter-spacing:1.4px}.credit-title{font-size:22px;font-weight:650;line-height:1.12;margin:12px 0 5px}.stamps{display:flex;gap:9px;margin:12px 0}.stamp{width:32px;height:32px;border:1px solid #777;border-radius:50%;display:grid;place-items:center;font-size:11px}.stamp.on{background:#fff;color:#111;border-color:#fff}.reward{font-size:11px;color:#ddd;background:#303030;padding:11px;border-radius:12px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.step{border-top:1px solid #ddd;padding-top:18px}.step b{font-size:11px;color:#999}.step h3{margin-top:17px}.contact{text-align:center;padding:80px 0}.contact h2{max-width:650px;margin:12px auto}.contact p{color:#777}.foot{border-top:1px solid #eee;padding:24px 0;color:#888;font-size:11px;display:flex;justify-content:space-between}
-@media(max-width:760px){header{height:76px}.nav{gap:12px}.logo{font-size:25px}.links a:not(.pill){display:none}.pill{font-size:11px;padding:10px 12px}.hero{padding:70px 0 55px;grid-template-columns:1fr;gap:32px}h1{letter-spacing:-3px}.art{height:265px}section{padding:55px 0}.head{display:block}.head p{margin-top:15px}.grid,.steps{grid-template-columns:1fr}.card{min-height:0}.feature{padding:27px;grid-template-columns:1fr;gap:25px}.credit{max-width:500px;width:100%;margin:auto}.foot{flex-direction:column;gap:10px}}
-@media(prefers-reduced-motion:reduce){.ring,.nbox,.orb{animation:none}}
+:root{--ink:#111;--muted:#686868;--line:#e9e9e9;--soft:#f6f6f4;--white:#fff;--radius:24px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--white);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1120px,calc(100% - 44px));margin:auto}
+header{min-height:82px;display:flex;align-items:center;border-bottom:1px solid #f0f0f0;overflow:hidden}
+.nav{display:flex;align-items:center;justify-content:space-between;width:100%;min-width:0;padding:0 2px}
+.logo{display:inline-block;font-size:27px;letter-spacing:-1.8px;font-weight:650;line-height:1.2;white-space:nowrap;margin-left:2px}
+.navlinks{display:flex;align-items:center;gap:30px;font-size:13px;color:#555}
+.navlinks a:hover{color:#000}
+.nav-cta{border:1px solid #171717;border-radius:999px;padding:11px 17px;color:#111;font-weight:600}
+.hero{padding:112px 0 96px;display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
+.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:2px;color:#777;font-weight:700}
+h1{font-size:clamp(46px,6.6vw,78px);line-height:.99;letter-spacing:-5px;font-weight:580;margin:23px 0 24px;max-width:720px}
+h1 span{color:#858585}
+.lead{font-size:17px;line-height:1.7;color:var(--muted);max-width:540px;margin:0}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 21px;border-radius:999px;font-size:13px;font-weight:650;transition:.2s}
+.btn-dark{background:#111;color:#fff}.btn-dark:hover{background:#333;transform:translateY(-2px)}
+.btn-light{border:1px solid #dedede;background:white}.btn-light:hover{border-color:#999}
+.hero-art{min-height:350px;background:linear-gradient(145deg,#f8f8f7,#eeeeec);border-radius:30px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;isolation:isolate}
+.orbit{width:245px;height:245px;border:1px solid #d6d6d2;border-radius:50%;position:absolute;animation:orbitFlow 5.5s linear infinite}
+.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #dededb;border-radius:50%;inset:25px}
+.orbit:after{inset:52px}
+.core{width:112px;height:112px;border-radius:32px;background:linear-gradient(145deg,#202020,#050505);color:#fff;display:grid;place-items:center;font-size:39px;font-weight:600;letter-spacing:-3px;z-index:2;box-shadow:0 22px 55px #0003;animation:coreDrift 3.2s ease-in-out infinite}
+.node{position:absolute;width:42px;height:42px;background:#fff;border:1px solid #e5e5e2;border-radius:14px;display:grid;place-items:center;font-size:17px;box-shadow:0 8px 22px #0000000a;animation:nodeFloat 2.6s ease-in-out infinite}
+.node.one{top:55px;right:80px;animation-delay:-.4s}.node.two{bottom:57px;left:70px;animation-delay:-1.3s}.node.three{bottom:74px;right:58px;animation-delay:-2s}
+@keyframes orbitFlow{to{transform:rotate(360deg)}}
+@keyframes coreDrift{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-7px) scale(1.035)}}
+@keyframes nodeFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@media(prefers-reduced-motion:reduce){.orbit,.core,.node{animation:none}}
+.section{padding:82px 0}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:32px}
+h2{font-size:clamp(30px,4vw,46px);letter-spacing:-2px;line-height:1.05;font-weight:570;margin:12px 0 0}
+.section-head p{max-width:400px;color:var(--muted);font-size:14px;line-height:1.65;margin:0}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{border:1px solid var(--line);border-radius:22px;padding:26px;min-height:220px;background:#fff}
+.card-icon{width:42px;height:42px;border-radius:13px;background:#f3f3f1;display:grid;place-items:center;font-size:18px;margin-bottom:30px}
+.card h3{font-size:19px;letter-spacing:-.5px;margin:0 0 10px}
+.card p{font-size:13px;line-height:1.7;color:var(--muted);margin:0}
+.feature{background:#111;color:#fff;border-radius:30px;padding:48px;display:grid;grid-template-columns:1fr .8fr;gap:40px;align-items:center;overflow:hidden}
+.feature .eyebrow{color:#aaa}
+.feature h2{font-size:clamp(34px,4.2vw,52px);max-width:560px}
+.feature p{color:#bdbdbd;line-height:1.7;font-size:14px;max-width:500px}
+.feature .btn{background:#fff;color:#111;margin-top:13px}
+.feature-visual{background:linear-gradient(145deg,#242424,#090909);border:1px solid #3a3a3a;border-radius:24px;aspect-ratio:1.586/1;padding:22px;transform:none;box-shadow:0 24px 55px #0004;display:flex;flex-direction:column;justify-content:space-between}
+.mock-top{display:flex;justify-content:space-between;align-items:center;color:#aaa;font-size:10px;letter-spacing:1px}
+.mock-title{font-size:23px;font-weight:650;margin:12px 0 5px}
+.mock-sub{font-size:11px;color:#aaa}
+.stamps{display:flex;gap:10px;margin:14px 0}
+.stamp{width:34px;height:34px;border-radius:50%;border:1px solid #666;display:grid;place-items:center;color:#ddd;font-size:11px}
+.stamp.active{background:#fff;color:#111;border-color:#fff}
+.reward{border-radius:13px;background:#303030;padding:13px;font-size:11px;color:#ddd}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.step{border-top:1px solid #ddd;padding-top:20px}
+.step b{font-size:12px;color:#999}
+.step h3{font-size:18px;margin:18px 0 8px}
+.step p{font-size:13px;color:var(--muted);line-height:1.65;margin:0}
+.contact{padding:75px 0 90px;text-align:center}
+.contact h2{max-width:650px;margin:14px auto}
+.contact p{color:var(--muted);font-size:14px;line-height:1.7}
+.contact .btn{margin-top:18px}
+footer{border-top:1px solid var(--line);padding:25px 0;color:#888;font-size:11px}
+.foot{display:flex;justify-content:space-between;gap:20px}
+@media(max-width:760px){
+ header{min-height:76px}.nav{gap:12px}.logo{font-size:25px}.navlinks a:not(.nav-cta){display:none}.nav-cta{padding:10px 13px;font-size:11px}
+ .hero{padding:72px 0 60px;grid-template-columns:1fr;gap:35px}
+ h1{letter-spacing:-3px}.hero-art{min-height:260px}
+ .section{padding:60px 0}.section-head{display:block}.section-head p{margin-top:16px}
+ .services{grid-template-columns:1fr}.card{min-height:0}
+ .feature{padding:28px;grid-template-columns:1fr;gap:25px}
+ .feature-visual{max-width:430px;width:100%;margin:auto}
+ .steps{grid-template-columns:1fr;gap:26px}
+ .foot{flex-direction:column}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="logo" href="#" aria-label="NAWS inicio">naws.</a>
+  <nav class="navlinks" aria-label="Navegación">
+    <a href="#soluciones">Soluciones</a><a href="#clubqr">Club QR</a><a href="#proceso">Cómo trabajamos</a>
+    <a class="nav-cta" href="#contacto">Hablemos</a>
+  </nav>
+</div></header>
 
-/* Agenda de videollamada */
-.booking{padding:76px 0 84px;background:#f6f6f4}.booking-shell{display:grid;grid-template-columns:.85fr 1.15fr;gap:42px;align-items:start;background:#fff;border:1px solid #e9e9e7;border-radius:28px;padding:clamp(24px,4vw,48px);box-shadow:0 18px 55px #00000008}.booking-copy h2{font-size:clamp(34px,4.2vw,48px);letter-spacing:-2px;line-height:1.04;margin:16px 0}.booking-copy p{color:#777;font-size:14px;line-height:1.75}.booking-note{display:flex;gap:12px;align-items:center;margin-top:28px;padding:15px;border-radius:15px;background:#f5f5f3;font-size:12px;color:#666}.booking-note strong{display:block;color:#111;margin-bottom:3px}.booking-form{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}.field label{font-size:11px;font-weight:700;color:#555}.field input,.field select,.field textarea{width:100%;border:1px solid #e3e3e1;background:#fff;border-radius:12px;padding:14px 13px;font:inherit;font-size:13px;color:#111;outline:none;min-height:48px}.field textarea{resize:vertical;min-height:85px}.field input:focus,.field select:focus,.field textarea:focus{border-color:#111;box-shadow:0 0 0 3px #1111110b}.booking-submit{grid-column:1/-1;border:0;background:#111;color:#fff;border-radius:999px;padding:16px 20px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;margin-top:4px}.booking-submit:hover{background:#333}.booking-legal{grid-column:1/-1;color:#888;font-size:10px;line-height:1.5;margin:0}@media(max-width:760px){.booking{padding:55px 0}.booking-shell{grid-template-columns:1fr;gap:25px;padding:23px}.booking-form{grid-template-columns:1fr}.field.full,.booking-submit,.booking-legal{grid-column:1}}
-</style></head><body>
-<header><div class="wrap nav"><a class="logo" href="./">naws.</a><nav class="links"><a href="#soluciones">Soluciones</a><a href="#clubqr">Club QR</a><a href="#proceso">Cómo trabajamos</a><a href="#videollamada">Videollamada</a><a class="pill" href="./club-qr-demo.html">Ver demo Club QR ↗</a></nav></div></header>
-<main><section class="wrap hero"><div><div class="eyebrow">Inteligencia artificial · Tecnología · Negocios</div><h1>Hacemos que la tecnología <span class="gray">trabaje para tu negocio.</span></h1><p class="lead">Creamos soluciones digitales, automatizaciones e inteligencia artificial para simplificar tareas y mejorar la forma en que trabajan los negocios.</p><div class="actions"><a class="btn dark" href="#soluciones">Conocé lo que hacemos ↗</a><a class="btn" href="./club-qr-demo.html">Probar Club QR ↗</a></div></div><div class="art"><div class="ring"></div><div class="nbox">N.</div><span class="orb o1">✳</span><span class="orb o2">⌘</span><span class="orb o3">↗</span></div></section>
-<section id="soluciones"><div class="wrap"><div class="head"><div><div class="eyebrow">Qué hacemos</div><h2>Tecnología útil.<br>Trabajo más simple.</h2></div><p>Diseñamos herramientas para resolver necesidades concretas de cada negocio, sin sumar complejidad innecesaria.</p></div><div class="grid"><article class="card"><div class="icon">✳</div><h3>Inteligencia artificial</h3><p>Asistentes y agentes de IA para atender consultas, organizar información y acompañar tareas del negocio.</p></article><article class="card"><div class="icon">↗</div><h3>Automatización</h3><p>Conectamos procesos y herramientas para reducir tareas repetitivas y dar más orden al trabajo diario.</p></article><article class="card"><div class="icon">▦</div><h3>Soluciones digitales</h3><p>Sistemas y experiencias digitales que facilitan la gestión y la relación con los clientes.</p></article></div></div></section>
-<section class="wrap" id="clubqr"><div class="feature"><div><div class="eyebrow">Una solución de NAWS</div><h2>Que tus clientes tengan motivos para volver.</h2><p>Club QR reúne menú digital, pedidos y un programa de visitas con recompensas. El cliente participa desde su celular y el comercio gestiona la actividad desde un panel.</p><a class="btn" href="./club-qr-demo.html">Ver cómo funciona Club QR ↗</a></div><div class="credit"><div class="credit-top"><span>CLUB QR</span><span>CAFETERÍA</span></div><div><div class="credit-title">Tu próxima visita<br>tiene premio.</div><div style="font-size:11px;color:#aaa">Sumá una visita con cada compra.</div></div><div><div class="stamps"><span class="stamp on">✓</span><span class="stamp on">✓</span><span class="stamp on">✓</span><span class="stamp">4</span><span class="stamp">5</span></div><div class="reward">☕ 5 visitas = 1 café de regalo</div></div></div></div></section>
-<section id="proceso"><div class="wrap"><div class="head"><div><div class="eyebrow">Cómo trabajamos</div><h2>De la necesidad<br>a una solución clara.</h2></div><p>Primero entendemos cómo funciona tu negocio. Después definimos qué tecnología tiene sentido incorporar.</p></div><div class="steps"><article class="step"><b>01 / ENTENDER</b><h3>Conocemos tu negocio</h3><p>Conversamos sobre tus procesos, tus clientes y lo que querés mejorar.</p></article><article class="step"><b>02 / DISEÑAR</b><h3>Proponemos una solución</h3><p>Definimos una herramienta concreta, acorde a la necesidad de tu negocio.</p></article><article class="step"><b>03 / IMPLEMENTAR</b><h3>La ponemos en marcha</h3><p>Configuramos la solución y te acompañamos durante su puesta en funcionamiento.</p></article></div></div></section>
-<section class="booking" id="videollamada"><div class="wrap"><div class="booking-shell"><div class="booking-copy"><div class="eyebrow">Hablemos de tu negocio</div><h2>Tu próxima idea empieza con una conversación.</h2><p>Reservá el día y horario que te quede cómodo. Coordinamos una videollamada para conocer tu negocio y conversar sobre cómo la tecnología y la IA pueden ayudarte.</p><div class="booking-note"><span style="font-size:22px">◷</span><div><strong>Reunión online</strong>Coordinamos la videollamada por WhatsApp.</div></div></div><form class="booking-form" id="bookingForm"><div class="field"><label for="bookingName">Tu nombre</label><input id="bookingName" name="nombre" autocomplete="name" placeholder="Cómo te llamás" required></div><div class="field"><label for="bookingBusiness">Nombre del negocio</label><input id="bookingBusiness" name="negocio" placeholder="Tu empresa o comercio" required></div><div class="field"><label for="bookingDate">Día preferido</label><input id="bookingDate" name="fecha" type="date" required></div><div class="field"><label for="bookingTime">Horario preferido</label><input id="bookingTime" name="hora" type="time" required></div><div class="field full"><label for="bookingTopic">¿Qué te interesa conversar?</label><select id="bookingTopic" name="tema" required><option value="">Elegí un tema</option><option>Inteligencia artificial y agentes</option><option>Automatización de tareas</option><option>Club QR para mi comercio</option><option>Desarrollo de una solución digital</option><option>Quiero conocer las opciones</option></select></div><div class="field full"><label for="bookingDetails">Contanos brevemente (opcional)</label><textarea id="bookingDetails" name="detalle" placeholder="¿Qué te gustaría mejorar en tu negocio?"></textarea></div><button class="booking-submit" type="submit">Solicitar videollamada por WhatsApp ↗</button><p class="booking-legal">La solicitud se enviará por WhatsApp. El día y horario quedan pendientes de confirmación por NAWS.</p></form></div></div></section>
-<section class="contact" id="contacto"><div class="wrap"><div class="eyebrow">Hablemos de tu negocio</div><h2>¿Qué te gustaría simplificar?</h2><p>Contanos qué necesitás y vemos cómo la tecnología puede ayudarte.</p><a class="btn dark" href="https://wa.me/5491168713479?text=Hola%20NAWS%2C%20quiero%20conocer%20sus%20soluciones." target="_blank" rel="noopener">Contactar a NAWS ↗</a></div></section></main>
-<footer><div class="wrap foot"><span class="logo" style="font-size:17px">naws.</span><span>Inteligencia y tecnología para negocios.</span><span>© 2026 NAWS</span></div></footer><script>
-const bookingDate=document.getElementById("bookingDate");if(bookingDate){const now=new Date();const localDate=new Date(now.getTime()-now.getTimezoneOffset()*60000).toISOString().slice(0,10);bookingDate.min=localDate;}
-document.getElementById("bookingForm").addEventListener("submit",function(event){event.preventDefault();const f=new FormData(this);const message=["Hola NAWS, quiero solicitar una videollamada.","Nombre: "+f.get("nombre"),"Negocio: "+f.get("negocio"),"Día preferido: "+f.get("fecha"),"Horario preferido: "+f.get("hora"),"Tema: "+f.get("tema"),"Detalle: "+(f.get("detalle")||"Sin detalle adicional")].join("\\n");window.open("https://wa.me/5491168713479?text="+encodeURIComponent(message),"_blank","noopener");});
-</script>
-</body></html>
+<main>
+<section class="wrap hero">
+ <div>
+  <div class="eyebrow">Inteligencia artificial · Tecnología · Negocios</div>
+  <h1>Hacemos que la tecnología <span>trabaje para tu negocio.</span></h1>
+  <p class="lead">Creamos soluciones digitales, automatizaciones e inteligencia artificial para simplificar tareas y mejorar la forma en que trabajan los negocios.</p>
+  <div class="actions">
+   <a class="btn btn-dark" href="#soluciones">Conocé lo que hacemos <span>↗</span></a>
+   <a class="btn btn-light" href="#clubqr">Explorar Club QR</a>
+  </div>
+ </div>
+ <div class="hero-art" aria-hidden="true">
+  <div class="orbit"></div><div class="core">N.</div>
+  <div class="node one">✳</div><div class="node two">⌘</div><div class="node three">↗</div>
+ </div>
+</section>
+
+<section class="section" id="soluciones">
+ <div class="wrap">
+  <div class="section-head">
+   <div><div class="eyebrow">Qué hacemos</div><h2>Tecnología útil.<br>Trabajo más simple.</h2></div>
+   <p>Diseñamos herramientas pensadas para resolver necesidades concretas de cada negocio, sin sumar complejidad innecesaria.</p>
+  </div>
+  <div class="services">
+   <article class="card"><div class="card-icon">✳</div><h3>Inteligencia artificial</h3><p>Asistentes y agentes de IA para atender consultas, organizar información y acompañar tareas del negocio.</p></article>
+   <article class="card"><div class="card-icon">↗</div><h3>Automatización</h3><p>Conectamos procesos y herramientas para reducir tareas repetitivas y dar más orden al trabajo diario.</p></article>
+   <article class="card"><div class="card-icon">▦</div><h3>Soluciones digitales</h3><p>Desarrollamos sistemas y experiencias digitales que facilitan la gestión y la relación con los clientes.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="wrap section" id="clubqr">
+ <div class="feature">
+  <div>
+   <div class="eyebrow">Una solución de NAWS</div>
+   <h2>Que tus clientes tengan motivos para volver.</h2>
+   <p>Club QR reúne menú digital, pedidos y un programa de visitas con recompensas. El cliente participa desde su celular y el comercio gestiona la actividad desde un panel.</p>
+   <a class="btn" href="club-qr-demo.html">Ver cómo funciona Club QR <span>↗</span></a>
+  </div>
+  <div class="feature-visual" aria-label="Vista ilustrativa de una tarjeta de fidelización">
+   <div class="mock-top"><span>CLUB QR</span><span>CAFETERÍA</span></div>
+   <div class="mock-title">Tu próxima visita<br>tiene premio.</div>
+   <div class="mock-sub">Sumá una visita con cada compra.</div>
+   <div class="stamps"><span class="stamp active">✓</span><span class="stamp active">✓</span><span class="stamp active">✓</span><span class="stamp">4</span><span class="stamp">5</span></div>
+   <div class="reward">☕ 5 visitas = 1 café de regalo</div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="proceso">
+ <div class="wrap">
+  <div class="section-head"><div><div class="eyebrow">Cómo trabajamos</div><h2>De la necesidad<br>a una solución clara.</h2></div><p>Primero entendemos cómo funciona tu negocio. Después definimos qué tecnología tiene sentido incorporar.</p></div>
+  <div class="steps">
+   <div class="step"><b>01 / ENTENDER</b><h3>Conocemos tu negocio</h3><p>Conversamos sobre tus procesos, tus clientes y lo que querés mejorar.</p></div>
+   <div class="step"><b>02 / DISEÑAR</b><h3>Proponemos una solución</h3><p>Definimos una herramienta concreta, acorde a la necesidad y al funcionamiento del negocio.</p></div>
+   <div class="step"><b>03 / IMPLEMENTAR</b><h3>La ponemos en marcha</h3><p>Configuramos la solución y te acompañamos durante su puesta en funcionamiento.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="contacto">
+ <div class="wrap">
+  <div class="eyebrow">Hablemos de tu negocio</div>
+  <h2>¿Qué te gustaría simplificar?</h2>
+  <p>Contanos qué necesitás y vemos cómo la tecnología puede ayudarte.</p>
+  <a class="btn btn-dark" href="https://wa.me/?text=Hola%20NAWS%2C%20quiero%20conocer%20sus%20soluciones." target="_blank" rel="noopener">Contactar a NAWS ↗</a>
+ </div>
+</section>
+</main>
+<footer><div class="wrap foot"><span class="logo" style="font-size:17px">naws.</span><span>Inteligencia y tecnología para negocios.</span><span>© 2026 NAWS</span></div></footer>
+</body>
+</html>
