@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -32,6 +32,16 @@ jobs:
           mkdir -p _site
           cp naws/index.html _site/index.html
           base64 --decode naws/club-qr-demo.html.gz.b64 | gzip --decompress > _site/club-qr-demo.html
+      - name: Store original demo HTML in repository
+        run: |
+          cp _site/club-qr-demo.html naws/club-qr-demo.html
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add naws/club-qr-demo.html
+          if ! git diff --cached --quiet; then
+            git commit -m "Store original Club QR demo HTML"
+            git push origin HEAD:main
+          fi
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
